@@ -318,6 +318,39 @@ a.card:hover{border-color:var(--teal);transform:translateY(-3px)}
 .arch div{background:var(--panel-2);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:2px}
 .arch b{font-size:.92rem}
 .arch span{font-size:.82rem;color:var(--ink-3)}
+/* ---------- Schémas, chiffres clés et tests (fiche A2) ---------- */
+.highlights{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:10px}
+.highlights div{background:var(--panel-2);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;gap:2px}
+.highlights b{font-family:var(--f-display);font-size:1.5rem;color:var(--teal);line-height:1.1}
+.highlights span{font-size:.82rem;color:var(--ink-3)}
+.dia{margin:0;display:grid;gap:8px}
+.dia-scroll{overflow-x:auto;border-radius:14px;background:var(--panel-2);border:1px solid var(--line);padding:12px}
+.dia svg{display:block;width:100%;min-width:640px;height:auto}
+.dia figcaption{font-size:.82rem;color:var(--ink-3)}
+.dia text{font-family:var(--f-body);font-size:12px;fill:var(--ink-2)}
+.dia .t{fill:var(--ink);font-weight:700;font-size:13px}
+.dia .m{font-family:var(--f-mono);font-size:11px;fill:var(--ink-3)}
+.dia .lbl{font-size:11.5px;font-weight:700;fill:var(--teal);letter-spacing:.04em}
+.dia .halo{paint-order:stroke;stroke:var(--night);stroke-width:5px;stroke-linejoin:round}
+.dia .frame{fill:none;stroke:var(--line);stroke-width:1.5;stroke-dasharray:6 6}
+.dia .box{fill:var(--panel-2);stroke:var(--line)}
+.dia .fw{fill:color-mix(in srgb,var(--warn) 12%,transparent);stroke:var(--warn)}
+.dia .vip{fill:var(--green-soft);stroke:var(--green)}
+.dia .tun{fill:var(--teal-soft);stroke:var(--teal);stroke-width:1.5}
+.dia .down{fill:color-mix(in srgb,#E5484D 12%,transparent);stroke:#E5484D;stroke-dasharray:4 3}
+.dia .ln{stroke:var(--ink-3);stroke-width:1.5;fill:none}
+.dia .dash{stroke-dasharray:5 4}
+.dia .vpn{stroke:var(--teal);stroke-width:2.5;fill:none;stroke-dasharray:7 5}
+.dia .act{stroke:var(--green);stroke-width:2;fill:none}
+.dia .bk{stroke:var(--green);stroke-width:2;fill:none;stroke-dasharray:6 5}
+.dia .tl{stroke:var(--teal);stroke-width:2;fill:none}
+.ah{fill:var(--ink-3)}.ahg{fill:var(--green)}.aht{fill:var(--teal)}
+.tests-wrap{overflow-x:auto}
+.tests{width:100%;border-collapse:collapse;font-size:.92rem;color:var(--ink-2)}
+.tests th,.tests td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.tests th{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
+.st{display:inline-block;font-size:.76rem;font-weight:700;font-style:normal;border-radius:999px;padding:1px 9px;border:1px solid currentColor;white-space:nowrap}
+.st.ok{color:var(--green)}.st.ko{color:#E5484D}.st.tbc{color:var(--warn)}
 
 /* Matrice compétences */
 .matrix-box{overflow-x:auto;border-radius:var(--r)}
@@ -402,7 +435,7 @@ footer .wrap > div{display:flex;justify-content:space-between;gap:12px;flex-wrap
           <a class="link" href="#accueil" data-nav="accueil"><svg aria-hidden="true"><use href="#i-accueil"/></svg><span>Accueil</span></a>
           <a class="link" href="#cv" data-nav="cv"><svg aria-hidden="true"><use href="#i-cv"/></svg><span>Curriculum Vitae</span></a>
           <a class="link" href="#stages" data-nav="stages"><svg aria-hidden="true"><use href="#i-stages"/></svg><span>Stages</span></a>
-          <a class="link" href="#ateliers" data-nav="ateliers"><svg aria-hidden="true"><use href="#i-ateliers"/></svg><span>Ateliers Pro</span></a>
+          <a class="link" href="#ateliers" data-nav="ateliers"><svg aria-hidden="true"><use href="#i-ateliers"/></svg><span>Réalisation</span></a>
           <a class="link" href="#veille" data-nav="veille"><svg aria-hidden="true"><use href="#i-veille"/></svg><span>Veille</span></a>
           <a class="link" href="#competences" data-nav="competences"><svg aria-hidden="true"><use href="#i-competences"/></svg><span>Compétences</span></a>
         </nav>
@@ -413,7 +446,7 @@ footer .wrap > div{display:flex;justify-content:space-between;gap:12px;flex-wrap
         <a class="clink" href="#accueil" data-nav="accueil" aria-label="Accueil"><svg aria-hidden="true"><use href="#i-accueil"/></svg><span>Accueil</span></a>
         <a class="clink" href="#cv" data-nav="cv" aria-label="Curriculum Vitae"><svg aria-hidden="true"><use href="#i-cv"/></svg><span>Curriculum Vitae</span></a>
         <a class="clink" href="#stages" data-nav="stages" aria-label="Stages"><svg aria-hidden="true"><use href="#i-stages"/></svg><span>Stages</span></a>
-        <a class="clink" href="#ateliers" data-nav="ateliers" aria-label="Ateliers Pro"><svg aria-hidden="true"><use href="#i-ateliers"/></svg><span>Ateliers Pro</span></a>
+        <a class="clink" href="#ateliers" data-nav="ateliers" aria-label="Réalisation"><svg aria-hidden="true"><use href="#i-ateliers"/></svg><span>Réalisation</span></a>
         <a class="clink" href="#veille" data-nav="veille" aria-label="Veille"><svg aria-hidden="true"><use href="#i-veille"/></svg><span>Veille</span></a>
         <a class="clink" href="#competences" data-nav="competences" aria-label="Compétences"><svg aria-hidden="true"><use href="#i-competences"/></svg><span>Compétences</span></a>
       </nav>
@@ -430,7 +463,7 @@ footer .wrap > div{display:flex;justify-content:space-between;gap:12px;flex-wrap
     <a class="tab" href="#accueil" data-nav="accueil"><svg aria-hidden="true"><use href="#i-accueil"/></svg><span class="tab-label">Accueil</span></a>
     <a class="tab" href="#cv" data-nav="cv"><svg aria-hidden="true"><use href="#i-cv"/></svg><span class="tab-label">CV</span></a>
     <a class="tab" href="#stages" data-nav="stages"><svg aria-hidden="true"><use href="#i-stages"/></svg><span class="tab-label">Stages</span></a>
-    <a class="tab" href="#ateliers" data-nav="ateliers"><svg aria-hidden="true"><use href="#i-ateliers"/></svg><span class="tab-label">Ateliers</span></a>
+    <a class="tab" href="#ateliers" data-nav="ateliers"><svg aria-hidden="true"><use href="#i-ateliers"/></svg><span class="tab-label">Réalisation</span></a>
     <a class="tab" href="#veille" data-nav="veille"><svg aria-hidden="true"><use href="#i-veille"/></svg><span class="tab-label">Veille</span></a>
     <a class="tab" href="#competences" data-nav="competences"><svg aria-hidden="true"><use href="#i-competences"/></svg><span class="tab-label">Compét.</span></a>
   </nav>
@@ -521,7 +554,7 @@ footer .wrap > div{display:flex;justify-content:space-between;gap:12px;flex-wrap
     <div class="grid">
       <a class="card" href="#cv"><h3>Curriculum Vitae</h3><p>Formation, expériences, compétences techniques. Version PDF téléchargeable.</p><span class="go">Ouvrir le CV →</span></a>
       <a class="card" href="#stages"><h3>Stages</h3><p>Stage à l'Institut Saint Dominique (Pau) : contexte, missions et 4 fiches de réalisation.</p><span class="go">Voir les stages →</span></a>
-      <a class="card" href="#ateliers"><h3>Ateliers Pro</h3><p>Réalisations menées en formation et en projet personnel, dont TauxPilot.</p><span class="go">Voir les ateliers →</span></a>
+      <a class="card" href="#ateliers"><h3>Réalisation</h3><p>Réalisations menées en formation et en projet personnel, dont MyCloud_MELON et TauxPilot.</p><span class="go">Voir les réalisations →</span></a>
       <a class="card" href="#veille"><h3>Veille technologique</h3><p>NetDevOps et Ansible : méthode PULL et PUSH, sources, journal et synthèses.</p><span class="go">Lire la veille →</span></a>
       <a class="card" href="#competences"><h3>Compétences</h3><p>Les six compétences du bloc 1 reliées aux réalisations et à leurs preuves.</p><span class="go">Voir le tableau →</span></a>
     </div>
@@ -763,18 +796,19 @@ pause</pre></div>
 <!-- ============ ATELIERS ============ -->
 <section class="view" data-view="ateliers" data-nav-parent="ateliers" hidden>
   <div class="page-head">
-    <span class="eyebrow">Ateliers Pro</span>
+    <span class="eyebrow">Réalisation</span>
     <h1>Réalisations en formation et projets</h1>
     <p>Une fiche par réalisation : contexte, besoin, contribution personnelle, démarche, résultat, compétences et preuves.</p>
   </div>
   <div class="grid">
     <a class="card" href="#r-tauxpilot"><span class="meta">Projet personnel · A1</span><h3>TauxPilot : conception et mise en production d'une application web</h3><p>Comparateur de livrets d'épargne et d'alertes de fin de taux promotionnel, hébergé sur une VM Debian avec Docker et HTTPS.</p><div class="chips"><span class="chip c">Présence en ligne</span><span class="chip c">Mode projet</span><span class="chip c">Mise à disposition</span><span class="chip c">Développement pro</span></div><span class="go">Lire la fiche →</span></a>
+    <a class="card" href="#r-melon"><span class="meta">Projet d'infrastructure · A2</span><h3>MyCloud_MELON : Pau – Bayonne</h3><p>Infrastructure multisite haute disponibilité : Pau et Bayonne sont reliés par VPN IPsec. Le projet comprend un service web avec IP virtuelle, la réplication MariaDB via TLS, des sauvegardes intersites, une messagerie, un chat et de la téléphonie IP.</p><div class="chips"><span class="chip c">Mise à disposition</span><span class="chip c">Mode projet</span><span class="chip c">Patrimoine</span><span class="chip c">Développement pro</span></div><span class="go">Lire la fiche →</span></a>
   </div>
 </section>
 
 <!-- ============ FICHE TAUXPILOT ============ -->
 <section class="view" data-view="r-tauxpilot" data-nav-parent="ateliers" hidden>
-  <nav class="crumb" aria-label="Fil d'Ariane"><a href="#ateliers">Ateliers Pro</a><span>/</span><span>A1</span></nav>
+  <nav class="crumb" aria-label="Fil d'Ariane"><a href="#ateliers">Réalisation</a><span>/</span><span>A1</span></nav>
   <div class="page-head"><span class="eyebrow">Réalisation professionnelle · A1</span><h1>TauxPilot : conception et mise en production d'une application web</h1></div>
   <div class="fiche">
     <aside class="fiche-aside">
@@ -802,6 +836,252 @@ pause</pre></div>
       </div>
       <div class="blk"><h3>Preuves</h3><div class="todo">Capture de la page d'accueil de tauxpilot.fr et du cadenas HTTPS.</div><div class="todo">Extrait du docker-compose.yml (sans secrets ni variables d'environnement).</div><div class="todo">Capture de l'historique Git ou d'un commit représentatif.</div></div>
       <div class="blk"><h3>Bilan réflexif</h3><p>Ce projet m'a appris qu'un service en production demande plus que du code : sauvegardes, retour arrière, sécurité et documentation. L'audit des calculs m'a montré qu'il faut tester avant de déployer, et qu'un rapport d'agent IA n'est pas une vérification. La suite : déployer le correctif des calculs en suivant un plan de retour arrière, et rendre les règles du pare-feu persistantes.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FICHE MYCLOUD_MELON ============ -->
+<section class="view" data-view="r-melon" data-nav-parent="ateliers" hidden>
+  <nav class="crumb" aria-label="Fil d'Ariane"><a href="#ateliers">Réalisation</a><span>/</span><span>A2</span></nav>
+  <div class="page-head"><span class="eyebrow">Réalisation professionnelle · A2</span><h1>MyCloud_MELON : infrastructure multisite haute disponibilité Pau – Bayonne</h1></div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+    <marker id="m-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="m-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ahg" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="m-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="aht" d="M0 0L10 5L0 10z"/></marker>
+  </defs></svg>
+  <div class="fiche">
+    <aside class="fiche-aside">
+      <div class="kv"><span>Période</span><b>Novembre – décembre 2026</b></div>
+      <div class="kv"><span>Cadre</span><b>Projet d'infrastructure en équipe, BTS SIO SISR</b></div>
+      <div class="kv"><span>Client fictif</span><b>Ludik&amp;Serious</b></div>
+      <div class="kv"><span>Mon rôle</span><b>Responsable du site de Pau</b></div>
+      <div class="kv"><span>Sites</span><b>Pau (Stormshield) et Bayonne (OPNsense), reliés par VPN IPsec</b></div>
+      <div class="kv"><span>Compétences</span><div class="chips"><span class="chip c">Mise à disposition</span><span class="chip c">Mode projet</span><span class="chip c">Patrimoine</span><span class="chip c">Développement pro</span></div></div>
+    </aside>
+    <div class="fiche-body">
+      <div class="highlights">
+        <div><b>2 sites</b><span>Pau et Bayonne, VPN IPsec</span></div>
+        <div><b>8 VM</b><span>sur le site de Pau, sous Proxmox</span></div>
+        <div><b>1 VIP</b><span>pour le Web en haute disponibilité</span></div>
+        <div><b>30 jours</b><span>de rétention annoncée pour les sauvegardes</span></div>
+      </div>
+
+      <div class="blk"><h3>Contexte et besoin</h3>
+        <p><strong>Ludik&amp;Serious</strong> conçoit des applications ludiques de sensibilisation au numérique. Les idées et ressources de ses collaborateurs sont dispersées entre courriels, notes papier et échanges informels. L'entreprise veut un outil collaboratif hébergé sur une infrastructure fiable.</p>
+        <p>Le cahier des charges impose un <strong>taux de disponibilité de 99 %</strong> et la protection de l'<strong>intégrité</strong> et de la <strong>confidentialité</strong> des données : aucune donnée ne doit être perdue en cas de panne ou d'attaque. Il demande aussi un serveur PHP 8 avec MariaDB, le HTTPS, des sauvegardes de la base, la sécurisation et la supervision.</p>
+        <p>Notre équipe a répondu avec <strong>MyCloud_MELON</strong>, une infrastructure répartie sur deux sites : Pau et Bayonne.</p>
+      </div>
+
+      <div class="blk"><h3>Objectifs</h3><ul>
+        <li>Rendre le service Web <strong>disponible même si un serveur tombe</strong>.</li>
+        <li>Ne perdre aucune donnée : copie de la base en continu, sauvegardes envoyées sur l'autre site.</li>
+        <li>Relier les deux sites de façon <strong>chiffrée</strong> et filtrer les flux.</li>
+        <li>Fournir les services de l'entreprise : fichiers, messagerie, chat, téléphonie, DNS.</li>
+        <li>Documenter l'infrastructure pour qu'un administrateur puisse la reconstruire.</li>
+      </ul></div>
+
+      <div class="blk"><h3>Ma contribution : le site de Pau</h3>
+        <p>J'étais responsable du site de Pau ; un coéquipier gérait le site de Bayonne (Web, base de données, supervision Zabbix).</p>
+        <ul>
+          <li>Pare-feu <strong>Stormshield</strong> et côté Pau du <strong>VPN IPsec</strong>.</li>
+          <li><strong>DNS interne BIND9</strong> pour le domaine <code>mycloud.local</code>, avec un serveur primaire et un secondaire.</li>
+          <li>Deux serveurs Web Apache / PHP en <strong>haute disponibilité</strong> avec Keepalived.</li>
+          <li><strong>Réplication MariaDB chiffrée en TLS</strong> et synchronisation des fichiers Web avec <strong>rsync</strong>.</li>
+          <li><strong>NAS</strong> (Samba, File Browser) et sauvegardes vers le NAS de Bayonne.</li>
+          <li>Messagerie <strong>Postfix / Dovecot / Roundcube</strong>, chat <strong>Prosody / Gajim</strong>, téléphonie <strong>Asterisk</strong>.</li>
+          <li>Rédaction du <strong>manuel technique</strong> (13 pages) : adressage, procédures, tests de recette.</li>
+        </ul>
+      </div>
+
+      <div class="blk"><h3>Architecture</h3>
+        <figure class="dia">
+          <div class="dia-scroll">
+            <svg viewBox="0 0 960 490" role="img" aria-labelledby="d1t"><title id="d1t">Architecture de MyCloud_MELON : site de Pau derrière un pare-feu Stormshield, site de Bayonne derrière un pare-feu OPNsense, reliés par un VPN IPsec à travers le WAN du lycée</title>
+              <rect class="box" x="405" y="6" width="150" height="30" rx="15"/><text class="t" x="480" y="26" text-anchor="middle">WAN du lycée</text>
+              <path class="ln" d="M405 21H240V78"/><path class="ln" d="M555 21H720V78"/>
+              <text class="lbl" x="22" y="54">SITE DE PAU · MON PÉRIMÈTRE</text>
+              <text class="lbl" x="502" y="54">SITE DE BAYONNE</text>
+              <rect class="frame" x="10" y="62" width="460" height="388" rx="18"/>
+              <rect class="frame" x="490" y="62" width="460" height="388" rx="18"/>
+              <rect class="fw" x="130" y="78" width="220" height="50" rx="12"/><text class="t" x="240" y="99" text-anchor="middle">Stormshield SNS · VM 184</text><text class="m" x="240" y="117" text-anchor="middle">pare-feu · passerelle .254</text>
+              <rect class="fw" x="610" y="78" width="220" height="50" rx="12"/><text class="t" x="720" y="99" text-anchor="middle">OPNsense</text><text class="m" x="720" y="117" text-anchor="middle">pare-feu · passerelle .1</text>
+              <path class="vpn" d="M350 103H610"/><text class="lbl halo" x="480" y="107" text-anchor="middle">VPN IPsec IKEv2</text>
+              <path class="ln" d="M240 128V142"/><rect class="box" x="26" y="142" width="424" height="20" rx="10"/><text class="m" x="238" y="156" text-anchor="middle">LAN 10.0.0.0/24</text>
+              <path class="ln" d="M720 128V142"/><rect class="box" x="506" y="142" width="424" height="20" rx="10"/><text class="m" x="718" y="156" text-anchor="middle">LAN 192.168.20.0/24</text>
+
+              <rect class="box" x="26" y="176" width="205" height="62" rx="12"/><text class="t" x="38" y="197">WEB1 · DNS primaire</text><text class="m" x="38" y="214">VM 214 · 10.0.0.60</text><text x="38" y="230">Apache, PHP, MariaDB</text>
+              <rect class="box" x="245" y="176" width="205" height="62" rx="12"/><text class="t" x="257" y="197">WEB2 · DNS secondaire</text><text class="m" x="257" y="214">VM 230 · 10.0.0.61</text><text x="257" y="230">Apache, PHP, MariaDB</text>
+              <path class="ln" d="M128 238V246M347 238V246"/>
+              <rect class="vip" x="26" y="246" width="424" height="24" rx="12"/><text class="t" x="238" y="263" text-anchor="middle" style="font-size:12px">VIP 10.0.0.62 · ha.mycloud.local · Keepalived / VRRP</text>
+              <rect class="box" x="26" y="282" width="205" height="62" rx="12"/><text class="t" x="38" y="303">Mail + chat</text><text class="m" x="38" y="320">VM 222 · 10.0.0.70</text><text x="38" y="336">Postfix, Dovecot, Prosody</text>
+              <rect class="box" x="245" y="282" width="205" height="62" rx="12"/><text class="t" x="257" y="303">Téléphonie IP</text><text class="m" x="257" y="320">VM 200 · 10.0.0.50</text><text x="257" y="336">Asterisk (SIP)</text>
+              <rect class="box" x="26" y="358" width="205" height="62" rx="12"/><text class="t" x="38" y="379">Postes Windows</text><text class="m" x="38" y="396">10.0.0.20 · 10.0.0.21</text><text x="38" y="412">clients de test</text>
+              <rect class="box" x="245" y="358" width="205" height="62" rx="12"/><text class="t" x="257" y="379">NAS Pau</text><text class="m" x="257" y="396">VM 157 · 10.0.0.40</text><text x="257" y="412">Samba, File Browser</text>
+
+              <rect class="box" x="506" y="176" width="205" height="62" rx="12"/><text class="t" x="518" y="197">Web</text><text class="m" x="518" y="214">192.168.20.10</text><text x="518" y="230">serveur Web</text>
+              <rect class="box" x="725" y="176" width="205" height="62" rx="12"/><text class="t" x="737" y="197">BDD</text><text class="m" x="737" y="214">192.168.20.20</text><text x="737" y="230">base de données</text>
+              <rect class="box" x="506" y="282" width="205" height="62" rx="12"/><text class="t" x="518" y="303">Poste Linux</text><text class="m" x="518" y="320">192.168.20.30</text><text x="518" y="336">client de test</text>
+              <rect class="box" x="725" y="282" width="205" height="62" rx="12"/><text class="t" x="737" y="303">Zabbix</text><text class="m" x="737" y="320">192.168.20.40</text><text x="737" y="336">supervision</text>
+              <rect class="box" x="506" y="358" width="205" height="62" rx="12"/><text class="t" x="518" y="379">NAS de secours</text><text class="m" x="518" y="396">192.168.20.50</text><text x="518" y="412">réception des sauvegardes</text>
+
+              <path class="bk" d="M347 420V472H608V424" marker-end="url(#m-g)"/><text class="lbl halo" x="478" y="476" text-anchor="middle">sauvegarde distante · SFTP</text>
+            </svg>
+          </div>
+          <figcaption>Vue logique. Les adresses WAN du lycée sont volontairement masquées. Toutes les VM tournent sous Proxmox.</figcaption>
+        </figure>
+        <div class="stack"><span>Proxmox</span><span>Debian</span><span>Stormshield SNS</span><span>OPNsense</span><span>IPsec IKEv2</span><span>BIND9</span><span>Apache</span><span>PHP</span><span>MariaDB</span><span>Keepalived</span><span>rsync</span><span>Samba</span><span>File Browser</span><span>SFTP</span><span>Postfix</span><span>Dovecot</span><span>Roundcube</span><span>Prosody</span><span>Gajim</span><span>Asterisk</span><span>Zabbix</span></div>
+      </div>
+
+      <div class="blk"><h3>Un choix assumé : pas d'Active Directory</h3>
+        <p>L'infrastructure n'utilise pas d'annuaire central. <strong>Chaque service gère ses propres comptes</strong> : comptes de messagerie sur le serveur mail, comptes XMPP créés dans Prosody, extensions SIP dans Asterisk. Les échanges entre machines utilisent des <strong>comptes techniques dédiés</strong> aux droits limités : un compte de réplication MariaDB autorisé depuis WEB2 seulement, un compte de synchronisation pour rsync, un compte de dépôt pour les sauvegardes.</p>
+        <p>Ce choix garde des services indépendants et simples à reconstruire. En contrepartie, il n'y a pas de connexion unique et chaque départ d'utilisateur doit être traité service par service. Avec plus d'utilisateurs, j'envisagerais un annuaire LDAP.</p>
+      </div>
+
+      <div class="blk"><h3>Sécurité</h3>
+        <figure class="dia">
+          <div class="dia-scroll">
+            <svg viewBox="0 0 960 280" role="img" aria-labelledby="d4t"><title id="d4t">Sécurité : chaque LAN est protégé par son pare-feu, et les deux pare-feu sont reliés par un tunnel IPsec chiffré à travers le WAN</title>
+              <rect class="box" x="20" y="40" width="250" height="200" rx="14"/><text class="t" x="36" y="66">LAN Pau · 10.0.0.0/24</text>
+              <text x="36" y="96">• SSH à clés : rsync, SFTP</text><text x="36" y="122">• TLS : réplication MariaDB</text><text x="36" y="148">• SIP / RTP : LAN uniquement</text><text x="36" y="174">• Comptes techniques limités</text><text x="36" y="200">• Admin : postes de gestion</text>
+              <path class="ln" d="M270 140H300"/>
+              <rect class="fw" x="300" y="105" width="140" height="70" rx="12"/><text class="t" x="370" y="129" text-anchor="middle">Stormshield</text><text x="370" y="148" text-anchor="middle">filtrage, NAT</text><text class="m" x="370" y="165" text-anchor="middle">refus par défaut</text>
+              <rect class="tun" x="440" y="128" width="80" height="24" rx="12"/><text class="lbl" x="480" y="144" text-anchor="middle">IPsec</text>
+              <rect class="fw" x="520" y="105" width="140" height="70" rx="12"/><text class="t" x="590" y="129" text-anchor="middle">OPNsense</text><text x="590" y="148" text-anchor="middle">filtrage, NAT</text><text class="m" x="590" y="165" text-anchor="middle">refus par défaut</text>
+              <path class="ln" d="M660 140H690"/>
+              <rect class="box" x="690" y="40" width="250" height="200" rx="14"/><text class="t" x="706" y="66">LAN Bayonne · 192.168.20.0/24</text>
+              <text x="706" y="96">• Supervision Zabbix</text><text x="706" y="122">• NAS de secours : dépôt SFTP</text><text x="706" y="148">• Services gérés par</text><text x="706" y="166">  un coéquipier</text>
+              <path class="ln dash" d="M370 175L430 210M590 175L530 210"/>
+              <ellipse class="box" cx="480" cy="222" rx="72" ry="22"/><text class="t" x="480" y="227" text-anchor="middle">WAN du lycée</text>
+              <text class="m" x="480" y="266" text-anchor="middle">entre les pairs : UDP 500 / 4500</text>
+            </svg>
+          </div>
+          <figcaption>Le tunnel IPsec chiffre tout le trafic entre les deux LAN quand il traverse le réseau du lycée.</figcaption>
+        </figure>
+        <ul>
+          <li><strong>Deux pare-feu de marques différentes</strong> : Stormshield à Pau, OPNsense à Bayonne. Chacun filtre son site et fait du NAT (traduction d'adresses) pour la sortie vers l'extérieur.</li>
+          <li><strong>VPN IPsec site à site (IKEv2)</strong> : un tunnel chiffré relie les deux LAN. Le trafic entre eux est exempté de NAT pour garder les vraies adresses.</li>
+          <li><strong>Politique de filtrage</strong> : refus par défaut avec journalisation, puis ouverture des seuls flux utiles. L'administration en HTTPS ou SSH est réservée aux postes de gestion.</li>
+          <li><strong>Flux chiffrés</strong> : SSH à clés pour rsync et SFTP, TLS (chiffrement des échanges) pour la réplication MariaDB. La téléphonie SIP n'est pas exposée au WAN. Le HTTPS du site et du webmail est prévu <span class="st tbc">à confirmer</span>.</li>
+          <li><strong>Secrets hors documentation</strong> : mots de passe, clé partagée du VPN et clés privées ne figurent dans aucun document.</li>
+        </ul>
+      </div>
+
+      <div class="blk"><h3>Haute disponibilité du Web</h3>
+        <p>Les clients ne s'adressent pas à un serveur précis mais à une <strong>adresse IP virtuelle (VIP)</strong>, <code>10.0.0.62</code>, nommée <code>ha.mycloud.local</code>. <strong>Keepalived</strong> fait porter cette adresse par le serveur actif. Les deux serveurs s'échangent en continu des annonces <strong>VRRP</strong>, un protocole qui élit le serveur qui porte la VIP. Si WEB1 ne répond plus, WEB2 prend automatiquement la VIP et les clients continuent d'utiliser la même adresse.</p>
+        <figure class="dia">
+          <div class="dia-scroll">
+            <svg viewBox="0 0 960 300" role="img" aria-labelledby="d2t"><title id="d2t">Haute disponibilité : en fonctionnement normal WEB1 porte la VIP ; en cas de panne de WEB1, WEB2 reprend la VIP</title>
+              <text class="lbl" x="20" y="20">1 · FONCTIONNEMENT NORMAL</text>
+              <rect class="frame" x="10" y="30" width="450" height="262" rx="16"/>
+              <rect class="box" x="170" y="44" width="130" height="36" rx="10"/><text class="t" x="235" y="67" text-anchor="middle">Client</text>
+              <path class="ln" d="M235 80V108" marker-end="url(#m-a)"/>
+              <rect class="vip" x="150" y="110" width="170" height="32" rx="16"/><text class="t" x="235" y="131" text-anchor="middle">VIP 10.0.0.62</text>
+              <path class="act" d="M200 142L135 194" marker-end="url(#m-g)"/>
+              <rect class="vip" x="40" y="198" width="180" height="64" rx="12"/><text class="t" x="52" y="220">WEB1 · actif</text><text class="m" x="52" y="237">10.0.0.60</text><text x="52" y="253">porte la VIP, répond</text>
+              <rect class="box" x="250" y="198" width="180" height="64" rx="12"/><text class="t" x="262" y="220">WEB2 · secours</text><text class="m" x="262" y="237">10.0.0.61</text><text x="262" y="253">en attente</text>
+              <path class="vpn" d="M220 230H250"/>
+              <text class="m" x="235" y="282" text-anchor="middle">annonces VRRP entre WEB1 et WEB2</text>
+
+              <text class="lbl" x="510" y="20">2 · PANNE DE WEB1</text>
+              <rect class="frame" x="500" y="30" width="450" height="262" rx="16"/>
+              <rect class="box" x="660" y="44" width="130" height="36" rx="10"/><text class="t" x="725" y="67" text-anchor="middle">Client</text>
+              <path class="ln" d="M725 80V108" marker-end="url(#m-a)"/>
+              <rect class="vip" x="640" y="110" width="170" height="32" rx="16"/><text class="t" x="725" y="131" text-anchor="middle">VIP 10.0.0.62</text>
+              <path class="act" d="M760 142L825 194" marker-end="url(#m-g)"/>
+              <rect class="down" x="530" y="198" width="180" height="64" rx="12"/><text class="t" x="542" y="220">WEB1 · en panne</text><text class="m" x="542" y="237">10.0.0.60</text><text x="542" y="253">ne répond plus</text>
+              <rect class="vip" x="740" y="198" width="180" height="64" rx="12"/><text class="t" x="752" y="220">WEB2 · actif</text><text class="m" x="752" y="237">10.0.0.61</text><text x="752" y="253">reprend la VIP</text>
+              <text class="m" x="725" y="282" text-anchor="middle">même adresse pour les clients, autre serveur</text>
+            </svg>
+          </div>
+          <figcaption>Basculement de la VIP validé lors des tests. Délai de bascule non mesuré.</figcaption>
+        </figure>
+        <p>Les deux serveurs restent identiques grâce à rsync pour les fichiers et à la réplication pour la base. Limite connue : la VIP ne bascule que le Web. Si le serveur MariaDB principal tombe, la promotion du réplica se fait <strong>à la main</strong>, après contrôle, pour éviter que les deux bases reçoivent des écritures.</p>
+      </div>
+
+      <div class="blk"><h3>Sauvegardes, réplication et reprise</h3>
+        <figure class="dia">
+          <div class="dia-scroll">
+            <svg viewBox="0 0 960 300" role="img" aria-labelledby="d3t"><title id="d3t">Sauvegardes : WEB1 copie ses fichiers vers WEB2 avec rsync et réplique sa base en TLS ; le NAS de Pau envoie des archives datées au NAS de Bayonne par SFTP</title>
+              <text class="lbl" x="20" y="16">PAU</text><text class="lbl" x="692" y="16">BAYONNE</text>
+              <rect class="frame" x="8" y="24" width="650" height="262" rx="16"/>
+              <rect class="frame" x="680" y="24" width="272" height="262" rx="16"/>
+              <rect class="box" x="24" y="44" width="220" height="86" rx="12"/><text class="t" x="36" y="66">WEB1 · production</text><text x="36" y="86">fichiers Web</text><text x="36" y="104">MariaDB principale</text><text class="m" x="36" y="121">10.0.0.60</text>
+              <rect class="box" x="420" y="44" width="220" height="86" rx="12"/><text class="t" x="432" y="66">WEB2 · copie à chaud</text><text x="432" y="86">copie des fichiers Web</text><text x="432" y="104">réplica en lecture seule</text><text class="m" x="432" y="121">10.0.0.61</text>
+              <path class="bk" d="M244 72H416" marker-end="url(#m-g)"/><text class="lbl halo" x="331" y="76" text-anchor="middle">rsync via SSH · 1 min</text>
+              <path class="tl" d="M244 106H416" marker-end="url(#m-t)"/><text class="lbl halo" x="331" y="110" text-anchor="middle">réplication TLS</text>
+              <rect class="box" x="24" y="176" width="220" height="86" rx="12"/><text class="t" x="36" y="198">NAS Pau · VM 157</text><text x="36" y="218">Samba, File Browser</text><text x="36" y="236">archives datées + SHA-256</text><text class="m" x="36" y="253">10.0.0.40</text>
+              <rect class="box" x="696" y="176" width="240" height="86" rx="12"/><text class="t" x="708" y="198">NAS de secours</text><text x="708" y="218">dépôt SFTP, compte dédié</text><text x="708" y="236">rétention annoncée : 30 j</text><text class="m" x="708" y="253">192.168.20.50</text>
+              <path class="bk" d="M244 206H692" marker-end="url(#m-g)"/><text class="lbl halo" x="470" y="210" text-anchor="middle">envoi SFTP · clé SSH dédiée · via le VPN</text>
+              <path class="ln dash" d="M696 244H248" marker-end="url(#m-a)"/><text class="m" x="470" y="264" text-anchor="middle">restauration contrôlée sur une cible isolée</text>
+            </svg>
+          </div>
+          <figcaption>Copie en continu sur le site de Pau, sauvegarde datée sur le site de Bayonne.</figcaption>
+        </figure>
+        <ul>
+          <li><strong>Réplication MariaDB</strong> : chaque écriture sur la base de WEB1 est recopiée sur WEB2. Le lien est chiffré en TLS et le compte de réplication n'est autorisé que depuis WEB2.</li>
+          <li><strong>rsync</strong> (outil de copie qui ne transfère que les différences) recopie les fichiers Web de WEB1 vers WEB2 chaque minute, par SSH. La base n'est jamais copiée par rsync à chaud, car les fichiers seraient incohérents.</li>
+          <li><strong>Sauvegarde intersite</strong> : le NAS de Pau crée des archives datées, calcule leur empreinte SHA-256 pour vérifier qu'elles sont intactes, puis les dépose par SFTP sur le NAS de Bayonne.</li>
+          <li><strong>Reprise</strong> : une archive se restaure d'abord sur une cible isolée, puis on compare son contenu et ses droits avant de toucher la production.</li>
+        </ul>
+        <p>Une réplique protège contre la panne d'un serveur, pas contre une erreur : une suppression est recopiée immédiatement. C'est pourquoi les archives datées sur l'autre site restent indispensables.</p>
+      </div>
+
+      <div class="blk"><h3>Services déployés à Pau</h3>
+        <div class="arch">
+          <div><b>DNS · BIND9</b><span>Zone mycloud.local, serveur primaire sur WEB1 et secondaire sur WEB2</span></div>
+          <div><b>Web · Apache + PHP</b><span>Même site sur deux nœuds derrière la VIP</span></div>
+          <div><b>Base · MariaDB</b><span>Primaire et réplica, réplication TLS</span></div>
+          <div><b>Fichiers · NAS</b><span>Samba pour le réseau, File Browser pour l'accès Web</span></div>
+          <div><b>Mail</b><span>Postfix (envoi), Dovecot (boîtes IMAP), Roundcube (webmail)</span></div>
+          <div><b>Chat · XMPP</b><span>Serveur Prosody, client Gajim</span></div>
+          <div><b>Téléphonie · Asterisk</b><span>Extensions SIP internes, appels entre postes</span></div>
+        </div>
+      </div>
+
+      <div class="blk"><h3>Tests et validation</h3>
+        <div class="tests-wrap"><table class="tests">
+          <thead><tr><th scope="col">Test</th><th scope="col">Résultat</th></tr></thead>
+          <tbody>
+            <tr><td>VPN : ping de Pau vers le pare-feu, le Web et la BDD de Bayonne, page Web en HTTP 200</td><td><span class="st ok">Validé</span></td></tr>
+            <tr><td>VPN : accès au poste Linux et à Zabbix de Bayonne</td><td><span class="st ko">Échec le 26/11</span> <span class="st tbc">à revérifier</span></td></tr>
+            <tr><td>DNS, VIP et site Web via ha.mycloud.local</td><td><span class="st ok">Validé</span></td></tr>
+            <tr><td>Basculement de la VIP de WEB1 vers WEB2</td><td><span class="st ok">Validé</span></td></tr>
+            <tr><td>Réplication MariaDB en TLS et synchronisation rsync</td><td><span class="st ok">Validé</span></td></tr>
+            <tr><td>Sauvegarde et restauration de Pau vers Bayonne</td><td><span class="st ok">Validé</span></td></tr>
+            <tr><td>Mail, chat entre deux comptes Gajim, appel entre deux postes SIP</td><td><span class="st ok">Validé</span></td></tr>
+            <tr><td>Restauration de Bayonne vers Pau, mesure du RPO et du RTO</td><td><span class="st tbc">à faire</span></td></tr>
+          </tbody>
+        </table></div>
+        <p class="muted" style="font-size:.88rem">Le RPO est la quantité de données qu'on accepte de perdre, le RTO le temps pour redémarrer un service. Résultats relevés avant la recette du 3 décembre 2026.</p>
+      </div>
+
+      <div class="blk"><h3>Difficultés et solutions</h3>
+        <div class="arch">
+          <div><b>Postes de Bayonne injoignables</b><span>Le 26/11, le poste Linux et Zabbix ne répondaient pas à travers le VPN. À contrôler : règles des deux pare-feu, sélecteurs du tunnel, journaux. Cause et correction <em class="st tbc">à confirmer</em>.</span></div>
+          <div><b>La VIP ne protège pas la base</b><span>Keepalived bascule le Web, pas MariaDB. Une procédure de promotion manuelle du réplica a été écrite pour éviter deux bases qui divergent.</span></div>
+          <div><b>Garder deux serveurs identiques</b><span>Fichiers copiés par rsync chaque minute, base par réplication. La procédure impose un essai à blanc de rsync avant toute copie réelle.</span></div>
+          <div><b>Domaine en .local</b><span>Ce suffixe peut entrer en conflit avec la découverte automatique mDNS : la résolution doit être vérifiée sur chaque client.</span></div>
+        </div>
+      </div>
+
+      <div class="blk"><h3>Compétences mobilisées</h3>
+        <div class="proof-sentence"><b>Mettre à disposition des utilisateurs un service informatique</b>J'ai installé et testé le Web en haute disponibilité, le DNS, le NAS, la messagerie, le chat et la téléphonie du site de Pau. Les tests de recette (basculement de la VIP, réplication, appels SIP) en sont la preuve.</div>
+        <div class="proof-sentence"><b>Travailler en mode projet</b>Nous avons réparti le travail par site et suivi les tâches dans Kanboard jusqu'à la recette du 3 décembre. Le tableau Kanboard et le manuel technique le montrent.</div>
+        <div class="proof-sentence"><b>Gérer le patrimoine informatique</b>J'ai recensé les VM, leurs rôles et leurs adresses dans un plan d'adressage, puis documenté les flux à ouvrir. Le manuel technique sert de référence pour reconstruire l'infrastructure.</div>
+        <div class="proof-sentence"><b>Organiser son développement professionnel</b>Je me suis formé à Keepalived, à la réplication MariaDB en TLS, à Prosody et à Asterisk, qui ne font pas partie des TP habituels.</div>
+      </div>
+
+      <div class="blk"><h3>Preuves</h3>
+        <div class="todo">Capture de <code>ip -br addr</code> sur WEB2 montrant la VIP après l'arrêt de WEB1.</div>
+        <div class="todo">Capture de <code>SHOW SLAVE STATUS</code> sur WEB2 (les deux lignes « Running: Yes », TLS actif).</div>
+        <div class="todo">Capture de la phase IPsec établie dans Stormshield ou OPNsense (adresses WAN masquées).</div>
+        <div class="todo">Capture d'un appel entre deux postes SIP et d'un échange dans Gajim.</div>
+        <div class="todo">Manuel technique MyCloud_MELON en PDF, relu sans secrets.</div>
+      </div>
+
+      <div class="blk"><h3>Bilan réflexif</h3>
+        <p>Ce projet m'a appris que la disponibilité se construit couche par couche : une VIP rend le Web disponible, mais il faut aussi une base répliquée, des fichiers synchronisés et des sauvegardes hors site. J'ai aussi compris la différence entre une réplique, qui suit la panne d'un serveur, et une sauvegarde datée, qui protège contre l'erreur ou l'attaque. Travailler à deux sites m'a obligé à documenter précisément les adresses et les flux pour que mon coéquipier puisse s'y fier. Pour aller plus loin : tester la restauration dans les deux sens et chronométrer la reprise, superviser aussi les serveurs de Pau dans Zabbix, et étudier un annuaire LDAP si le nombre d'utilisateurs augmente.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -882,25 +1162,26 @@ pause</pre></div>
       <th scope="col"><a href="#r-impression">R3<br>Impression</a></th>
       <th scope="col"><a href="#r-suite">R4<br>La Suite</a></th>
       <th scope="col"><a href="#r-tauxpilot">A1<br>TauxPilot</a></th>
+      <th scope="col"><a href="#r-melon">A2<br>MELON</a></th>
       <th scope="col"><a href="#veille">Veille<br>NetDevOps</a></th>
     </tr></thead>
     <tbody>
-      <tr><th scope="row">Gérer le patrimoine informatique<small>Inventaire, droits, licences</small></th><td><i class="dot full" aria-label="principale"></i></td><td></td><td><i class="dot half" aria-label="en appui"></i></td><td><i class="dot half" aria-label="en appui"></i></td><td></td><td></td></tr>
-      <tr><th scope="row">Répondre aux incidents et aux demandes d'assistance et d'évolution<small>Diagnostic, résolution</small></th><td></td><td><i class="dot full" aria-label="principale"></i></td><td><i class="dot full" aria-label="principale"></i></td><td></td><td></td><td></td></tr>
-      <tr><th scope="row">Développer la présence en ligne de l'organisation<small>Site, domaine, publication</small></th><td></td><td></td><td></td><td></td><td><i class="dot full" aria-label="principale"></i></td><td></td></tr>
-      <tr><th scope="row">Travailler en mode projet<small>Planification, suivi, Git</small></th><td></td><td></td><td></td><td></td><td><i class="dot full" aria-label="principale"></i></td><td></td></tr>
-      <tr><th scope="row">Mettre à disposition des utilisateurs un service informatique<small>Installation, tests, déploiement</small></th><td><i class="dot full" aria-label="principale"></i></td><td><i class="dot half" aria-label="en appui"></i></td><td><i class="dot half" aria-label="en appui"></i></td><td></td><td><i class="dot full" aria-label="principale"></i></td><td></td></tr>
-      <tr><th scope="row">Organiser son développement professionnel<small>Veille, autoformation</small></th><td></td><td></td><td></td><td><i class="dot full" aria-label="principale"></i></td><td><i class="dot half" aria-label="en appui"></i></td><td><i class="dot full" aria-label="principale"></i></td></tr>
+      <tr><th scope="row">Gérer le patrimoine informatique<small>Inventaire, droits, licences</small></th><td><i class="dot full" aria-label="principale"></i></td><td></td><td><i class="dot half" aria-label="en appui"></i></td><td><i class="dot half" aria-label="en appui"></i></td><td></td><td><i class="dot half" aria-label="en appui"></i></td><td></td></tr>
+      <tr><th scope="row">Répondre aux incidents et aux demandes d'assistance et d'évolution<small>Diagnostic, résolution</small></th><td></td><td><i class="dot full" aria-label="principale"></i></td><td><i class="dot full" aria-label="principale"></i></td><td></td><td></td><td></td><td></td></tr>
+      <tr><th scope="row">Développer la présence en ligne de l'organisation<small>Site, domaine, publication</small></th><td></td><td></td><td></td><td></td><td><i class="dot full" aria-label="principale"></i></td><td></td><td></td></tr>
+      <tr><th scope="row">Travailler en mode projet<small>Planification, suivi, Git</small></th><td></td><td></td><td></td><td></td><td><i class="dot full" aria-label="principale"></i></td><td><i class="dot full" aria-label="principale"></i></td><td></td></tr>
+      <tr><th scope="row">Mettre à disposition des utilisateurs un service informatique<small>Installation, tests, déploiement</small></th><td><i class="dot full" aria-label="principale"></i></td><td><i class="dot half" aria-label="en appui"></i></td><td><i class="dot half" aria-label="en appui"></i></td><td></td><td><i class="dot full" aria-label="principale"></i></td><td><i class="dot full" aria-label="principale"></i></td><td></td></tr>
+      <tr><th scope="row">Organiser son développement professionnel<small>Veille, autoformation</small></th><td></td><td></td><td></td><td><i class="dot full" aria-label="principale"></i></td><td><i class="dot half" aria-label="en appui"></i></td><td><i class="dot half" aria-label="en appui"></i></td><td><i class="dot full" aria-label="principale"></i></td></tr>
     </tbody>
   </table></div>
 
   <div class="comp-list">
-    <div class="comp"><div class="comp-head"><span class="n">C1</span><h3>Gérer le patrimoine informatique</h3></div><ul><li><a href="#r-salle-info">R1</a> : renouvellement et recensement des 36 postes dans IACA.</li><li><a href="#r-impression">R3</a> : inventaire des imprimantes avec STUDIUM.</li><li><a href="#r-suite">R4</a> : comparaison des licences actuelles et des solutions libres.</li></ul></div>
+    <div class="comp"><div class="comp-head"><span class="n">C1</span><h3>Gérer le patrimoine informatique</h3></div><ul><li><a href="#r-salle-info">R1</a> : renouvellement et recensement des 36 postes dans IACA.</li><li><a href="#r-impression">R3</a> : inventaire des imprimantes avec STUDIUM.</li><li><a href="#r-suite">R4</a> : comparaison des licences actuelles et des solutions libres.</li><li><a href="#r-melon">A2</a> : plan d'adressage, inventaire des VM et des flux.</li></ul></div>
     <div class="comp"><div class="comp-head"><span class="n">C2</span><h3>Répondre aux incidents et aux demandes d'assistance et d'évolution</h3></div><ul><li><a href="#r-reseau">R2</a> : poste sur le mauvais VLAN, pannes réseau en Info 2.</li><li><a href="#r-impression">R3</a> : imprimante absente des sessions au CDI.</li></ul></div>
     <div class="comp"><div class="comp-head"><span class="n">C3</span><h3>Développer la présence en ligne de l'organisation</h3></div><ul><li><a href="#r-tauxpilot">A1</a> : site public en HTTPS sur tauxpilot.fr, e-mails transactionnels.</li></ul></div>
-    <div class="comp"><div class="comp-head"><span class="n">C4</span><h3>Travailler en mode projet</h3></div><ul><li><a href="#r-tauxpilot">A1</a> : plan de MVP, journal de reprise, versionnement Git.</li></ul></div>
-    <div class="comp"><div class="comp-head"><span class="n">C5</span><h3>Mettre à disposition des utilisateurs un service informatique</h3></div><ul><li><a href="#r-salle-info">R1</a> : postes déployés et testés avant la reprise des cours.</li><li><a href="#r-reseau">R2</a> : accès à Veyon via NAT.</li><li><a href="#r-impression">R3</a> : nouvelles files d'impression créées et testées.</li><li><a href="#r-tauxpilot">A1</a> : déploiement en conteneurs avec contrôle de santé.</li></ul></div>
-    <div class="comp"><div class="comp-head"><span class="n">C6</span><h3>Organiser son développement professionnel</h3></div><ul><li><a href="#veille">Veille NetDevOps</a> : dispositif PULL / PUSH et journal.</li><li><a href="#r-suite">R4</a> : étude de La Suite Numérique.</li><li><a href="#r-tauxpilot">A1</a> : autoformation à Docker, FastAPI et Next.js.</li></ul></div>
+    <div class="comp"><div class="comp-head"><span class="n">C4</span><h3>Travailler en mode projet</h3></div><ul><li><a href="#r-tauxpilot">A1</a> : plan de MVP, journal de reprise, versionnement Git.</li><li><a href="#r-melon">A2</a> : travail réparti par site, suivi dans Kanboard, recette.</li></ul></div>
+    <div class="comp"><div class="comp-head"><span class="n">C5</span><h3>Mettre à disposition des utilisateurs un service informatique</h3></div><ul><li><a href="#r-salle-info">R1</a> : postes déployés et testés avant la reprise des cours.</li><li><a href="#r-reseau">R2</a> : accès à Veyon via NAT.</li><li><a href="#r-impression">R3</a> : nouvelles files d'impression créées et testées.</li><li><a href="#r-tauxpilot">A1</a> : déploiement en conteneurs avec contrôle de santé.</li><li><a href="#r-melon">A2</a> : Web en haute disponibilité, DNS, NAS, mail, chat et téléphonie testés.</li></ul></div>
+    <div class="comp"><div class="comp-head"><span class="n">C6</span><h3>Organiser son développement professionnel</h3></div><ul><li><a href="#veille">Veille NetDevOps</a> : dispositif PULL / PUSH et journal.</li><li><a href="#r-suite">R4</a> : étude de La Suite Numérique.</li><li><a href="#r-tauxpilot">A1</a> : autoformation à Docker, FastAPI et Next.js.</li><li><a href="#r-melon">A2</a> : autoformation à Keepalived, Prosody et Asterisk.</li></ul></div>
   </div>
 </section>
 
@@ -1137,7 +1418,7 @@ function sceneSvg(name,theme){var k=name+'|'+theme;if(_sc[k])return _sc[k];
   var views = Array.prototype.slice.call(document.querySelectorAll('[data-view]'));
   var names = views.map(function(v){return v.getAttribute('data-view');});
   var navLinks = document.querySelectorAll('[data-nav]');
-  var LABELS = {accueil:'Accueil',cv:'Curriculum Vitae',stages:'Stages',ateliers:'Ateliers Pro',veille:'Veille',competences:'Compétences'};
+  var LABELS = {accueil:'Accueil',cv:'Curriculum Vitae',stages:'Stages',ateliers:'Réalisation',veille:'Veille',competences:'Compétences'};
   /* Un paysage TauxPilot par rubrique */
   var SCENE = {accueil:'parcours',cv:'connexion',stages:'epargne',ateliers:'comparateur',veille:'alertes',competences:'epargne'};
   var root = document.documentElement;
