@@ -326,6 +326,7 @@ a.card:hover{border-color:var(--teal);transform:translateY(-3px)}
 .dia{margin:0;display:grid;gap:8px}
 .dia-scroll{overflow-x:auto;border-radius:14px;background:var(--panel-2);border:1px solid var(--line);padding:12px}
 .dia svg{display:block;width:100%;min-width:640px;height:auto}
+.dia img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 .dia figcaption{font-size:.82rem;color:var(--ink-3)}
 .dia text{font-family:var(--f-body);font-size:12px;fill:var(--ink-2)}
 .dia .t{fill:var(--ink);font-weight:700;font-size:13px}
@@ -929,6 +930,12 @@ pause</pre></div>
           </div>
           <figcaption>Vue logique. Les adresses WAN du lycée sont volontairement masquées. Toutes les VM tournent sous Proxmox.</figcaption>
         </figure>
+        <figure class="dia">
+          <a href="assets/melon/schema-pau-bayonne.png" aria-label="Agrandir le schéma réseau de Pau et Bayonne">
+            <img src="assets/melon/schema-pau-bayonne.png" width="1491" height="1055" loading="lazy" alt="Schéma de travail des sites de Pau et Bayonne, reliés par un tunnel IPsec entre Stormshield et OPNsense.">
+          </a>
+          <figcaption>Schéma de travail Pau–Bayonne, adresses WAN masquées. La vue logique ci-dessus détaille le trajet des sauvegardes entre les deux NAS.</figcaption>
+        </figure>
         <div class="stack"><span>Proxmox</span><span>Debian</span><span>Stormshield SNS</span><span>OPNsense</span><span>IPsec IKEv2</span><span>BIND9</span><span>Apache</span><span>PHP</span><span>MariaDB</span><span>Keepalived</span><span>rsync</span><span>Samba</span><span>File Browser</span><span>SFTP</span><span>Postfix</span><span>Dovecot</span><span>Roundcube</span><span>Prosody</span><span>Gajim</span><span>Asterisk</span><span>Zabbix</span></div>
       </div>
 
@@ -1072,6 +1079,12 @@ pause</pre></div>
       </div>
 
       <div class="blk"><h3>Preuves</h3>
+        <figure class="dia">
+          <a href="assets/melon/extrait-recette-melon.png" aria-label="Agrandir l’extrait du tableau de recette">
+            <img src="assets/melon/extrait-recette-melon.png" width="1000" height="296" loading="lazy" alt="Tableau du manuel technique indiquant les contrôles rapportés comme réussis et les vérifications encore à faire.">
+          </a>
+          <figcaption>Extrait du manuel technique du 1er décembre 2026. Le tableau consigne les résultats rapportés et les contrôles à compléter.</figcaption>
+        </figure>
         <div class="todo">Capture de <code>ip -br addr</code> sur WEB2 montrant la VIP après l'arrêt de WEB1.</div>
         <div class="todo">Capture de <code>SHOW SLAVE STATUS</code> sur WEB2 (les deux lignes « Running: Yes », TLS actif).</div>
         <div class="todo">Capture de la phase IPsec établie dans Stormshield ou OPNsense (adresses WAN masquées).</div>
